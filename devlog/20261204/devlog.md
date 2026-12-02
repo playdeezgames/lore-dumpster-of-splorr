@@ -1,6 +1,6 @@
 # Lore Dumpster of SPLORR!! demo is on itch.io
 
-*Draft for December 4, 2026 (not for the post: this line). Post type: Major update or launch. For the picture, use itch's hosted copy of the cover or the `06-kitchen.png` screenshot once the page has it. Not approved by the user yet.*
+*Draft for December 4, 2026 (not for the post: this line). Post type: Major update or launch. For the picture, use itch's hosted copy of the cover or the `06-kitchen.png` screenshot once the page has it. Approved by the user December 2, 2026 ("Approve both drafts").*
 
 Lore Dumpster of SPLORR!! has been playable on GitHub Pages since November 24. Today the demo gets a page here too.
 
